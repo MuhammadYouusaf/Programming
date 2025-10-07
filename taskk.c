@@ -1,32 +1,29 @@
 #include <stdio.h>
 int main()
 {
+int pedestrians=0;
+int Ticket_price=60;
+int Seat_booked=0;
+int total_price=0;
+while (Seat_booked<=15){
+  
+ pedestrians++;
+if (pedestrians%4==0){
 
-int a , b;
+  Seat_booked++;
+ 
+  
+  
 
-printf("Enter the first number =");
-scanf("%d" , &a);
+total_price=Seat_booked*Ticket_price;
+printf("pedestrians %d Take a Ticket .\n" , pedestrians);
+printf("Seat Booked %d.\n" , Seat_booked);
 
-printf("Enter the second Number =");
-scanf("%d" , &b);
-
-int LCM;
-int Result;
-
-if (a%2==0 || b%2==0){
-
-    Result = a * b;
-    LCM= Result/2;
-
-  printf("The LCM OF %d and %d is = %d\n" , a, b, LCM);  
-}else{
-
-    LCM= a * b;
-    
-printf("The LCM OF %d and %d is = %d \n" , a, b , LCM);
 }
 
+}
 
-   return 0;
-
+printf("Total Balanced is  %d\n" , total_price);
+printf("Bus is Full . Booking Closed\n");
+return 0;
 }
